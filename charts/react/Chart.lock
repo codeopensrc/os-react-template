@@ -1,9 +1,9 @@
 dependencies:
 - name: tpl
   repository: file://../tpl
-  version: 0.10.0
+  version: 0.10.1
 - name: tpl
   repository: file://../tpl
-  version: 0.10.0
-digest: sha256:418a7157a49d0fa384818053d721b4defa58873435fdf7585f485848ea3a68ee
-generated: "2025-09-10T04:49:55.624392159Z"
+  version: 0.10.1
+digest: sha256:c44c37f477d48415923c1a843f53f8ee2fc18d262e108d65bfa753a1474b3cb4
+generated: "2026-08-23T11:45:43.648932928Z"

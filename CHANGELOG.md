@@ -1,4 +1,11 @@
 
+# 0.12.1 - (*2026-08-23*)
+
+#### **Changed (1)**
+- [ [297c28d](https://gitlab.codeopensrc.com/os/react-template/-/commit/297c28d) ] **`changed, added`** - Update node and npm  
+
+<br><br><br>
+
 # 0.12.0 - (*2025-09-10*)
 
 #### **Added (2)**
