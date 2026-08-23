@@ -307,6 +307,11 @@ createFileConfigMaps: &createFileConfigMaps
 ciLabels: &ciLabels {}
 ciAnnotations: &ciAnnotations {}
 
+pdb: &pdb
+  enabled: false
+  minAvailable: 0
+  maxUnavailable: 1
+  #unhealthyPodEvictionPolicy: "" #IfHealthyBudget or AlwaysAllow
 
 
 ## Was part of another idea
@@ -354,3 +359,4 @@ template: &template
   createFileConfigMaps: *createFileConfigMaps
   ciLabels: *ciLabels
   ciAnnotations: *ciAnnotations
+  pdb: *pdb
