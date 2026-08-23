@@ -30,6 +30,7 @@ variables:
   BUILDKITD_NAMESPACE: buildkitd
   DOCKERFILE: Dockerfile
   ENABLE_DB: "true"
+  CONSUL_ENABLED: "false"
   SKAFFOLD_CLI_OPTS: "--interactive=false --update-check=false"
   SAMPLE_SECRET: "secret_value"
   RELEASE:
@@ -162,7 +163,7 @@ default:
   - |
     ENABLE_CONSUL=false
     RECLAIM_POLICY=Delete
-    [[ $KUBE_NAMESPACE = "production" ]] && ENABLE_CONSUL=true
+    [[ $KUBE_NAMESPACE = "production" && $CONSUL_ENABLED = "true" ]] && ENABLE_CONSUL=true
     #[[ $KUBE_NAMESPACE = "production" ]] && RECLAIM_POLICY=Retain
     cat <<EOF > helm_ci_values.yaml
     app:
