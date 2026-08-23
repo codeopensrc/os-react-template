@@ -46,7 +46,7 @@ ARG NODE_ENV=production
 ENV NODE_ENV $NODE_ENV
 COPY --from=src /usr/local/lib/node_modules/pm2 /usr/local/lib/node_modules/pm2
 RUN ln -s /usr/local/lib/node_modules/pm2/bin/pm2* /usr/bin
-COPY --from=src /home/app/prod_mods /home/app/node_modules
+COPY --from=src /home/app/prod_mod[s] /home/app/node_modules
 COPY --from=src /home/app/package-lock.json /home/app/package-lock.json
 COPY --from=src /home/app/server /home/app/server
 COPY --from=src /home/app/pub /home/app/pub
