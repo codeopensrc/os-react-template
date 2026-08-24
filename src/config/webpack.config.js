@@ -41,7 +41,6 @@ module.exports = [{
         //unsafeCache: true,
         rules: [
             {test: /\.(svg|png|jpe?g|ico)/, type: "asset", generator: {filename: "assets/images/[name][ext][query]"}},
-            {test: /\.(svg|png|jpe?g|ico)/, type: "asset", generator: {filename: "style/images/[name][ext][query]"}},
             {test: /\.less/, use: ["style-loader", "css-loader", "less-loader"] },
             {test: /\.json/, use: ["json-loader"] },
             //{test: /\.yaml/, use: ["yaml-loader"] },

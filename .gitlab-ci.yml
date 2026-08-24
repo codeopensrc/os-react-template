@@ -200,6 +200,9 @@ default:
         ENABLE_DB:            "${ENABLE_DB}"
         AUTH_URL:             "${AUTH_URL}"
         DEV_DATABASE_URL_ORIGIN: "mongodb://${APPNAME}-db:27017"
+      pdb:
+        enabled: true
+        maxUnavailable: 1
     db:
       enabled: $ENABLE_DB
       ciLabels:
@@ -360,6 +363,8 @@ deploy_review:
   - export APPNAME
   - export KUBE_NAMESPACE
   - *skaffold_deploy
+  ## TODO: If error on deploy, needs to delete
+  ## TODO: If "db" in branch/release name, wont deploy with db enabled
   artifacts:
     reports:
       dotenv: deploy.env 
