@@ -310,7 +310,7 @@ ciAnnotations: &ciAnnotations {}
 pdb: &pdb
   enabled: false
   minAvailable: 0
-  maxUnavailable: 1
+  maxUnavailable: 0
   #unhealthyPodEvictionPolicy: "" #IfHealthyBudget or AlwaysAllow
 
 

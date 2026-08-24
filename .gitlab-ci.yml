@@ -200,6 +200,9 @@ default:
         ENABLE_DB:            "${ENABLE_DB}"
         AUTH_URL:             "${AUTH_URL}"
         DEV_DATABASE_URL_ORIGIN: "mongodb://${APPNAME}-db:27017"
+      pdb:
+        enabled: true
+        maxUnavailable: 1
     db:
       enabled: $ENABLE_DB
       ciLabels:
