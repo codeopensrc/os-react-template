@@ -363,6 +363,8 @@ deploy_review:
   - export APPNAME
   - export KUBE_NAMESPACE
   - *skaffold_deploy
+  ## TODO: If error on deploy, needs to delete
+  ## TODO: If at least "db$" in branch/release name, wont deploy
   artifacts:
     reports:
       dotenv: deploy.env 
